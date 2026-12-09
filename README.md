@@ -13,10 +13,11 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/▼%20EXPLORE%20MY%20PROFILE-0D9488?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/▼%20EXPLORE%20MY%20PROFILE-0D9488?style=for-the-badge&labelColor=0d1117" />
 </p>
 
 <details>
-<summary><b>Click to Explore Full Profile</b></summary>
+<summary align="center"><b>Click to Explore Full Profile</b></summary>
 
 <br>
 

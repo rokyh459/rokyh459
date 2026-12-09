@@ -12,8 +12,12 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/▼%20EXPLORE%20MY%20PROFILE-0D9488?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/▼%20EXPLORE%20MY%20PROFILE-0D9488?style=for-the-badge&labelColor=0d1117" />
+  <a href="https://rokyh459.github.io/portfolio/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/🌐_EXPLORE_MY_PORTFOLIO-0D9488?style=for-the-badge&labelColor=0d1117" alt="Explore My Portfolio" />
+  </a>
+  <a href="YOUR_LINKEDIN_PROFILE_URL" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/IN-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
+  </a>
 </p>
 
 <details>

@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,django,mysql,js,react,nextjs" width="388" alt="PHP, Laravel, Node.js, Python, Django, MySQL, JavaScript, React, Next.js">
-  <img src="https://skillicons.dev/icons?i=tailwind,html,css,git,github,docker,linux,vscode" width="344" alt="Tailwind CSS, HTML, CSS, Git, GitHub, Docker, Linux, VS Code">
+  <picture><img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,django,mysql,js,react,nextjs" width="388" alt="PHP, Laravel, Node.js, Python, Django, MySQL, JavaScript, React, Next.js"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=tailwind,html,css,git,github,docker,linux,vscode" width="344" alt="Tailwind CSS, HTML, CSS, Git, GitHub, Docker, Linux, VS Code"></picture>
 </p>
 
 <p align="center">

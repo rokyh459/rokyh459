@@ -2,13 +2,13 @@
   <title>Roky Hossain — Full-Stack Developer and Software Engineer</title>
   <defs>
     <radialGradient id="sky" cx="78%" cy="48%" r="74%">
-      <stop stop-color="#14405c"/><stop offset=".37" stop-color="#171638"/><stop offset=".78" stop-color="#080e20"/><stop offset="1" stop-color="#060c19"/>
+      <stop stop-color="#763c78"/><stop offset=".37" stop-color="#42265e"/><stop offset=".78" stop-color="#221939"/><stop offset="1" stop-color="#16122c"/>
     </radialGradient>
     <linearGradient id="light" x2="1" y2=".3">
-      <stop stop-color="#46ffdf"/><stop offset=".45" stop-color="#5acaff"/><stop offset=".75" stop-color="#977bff"/><stop offset="1" stop-color="#ff87e9"/>
+      <stop stop-color="#ffb894"/><stop offset=".45" stop-color="#ff92c6"/><stop offset=".75" stop-color="#b29aff"/><stop offset="1" stop-color="#ffd197"/>
     </linearGradient>
     <linearGradient id="ice" x2=".25" y2="1">
-      <stop stop-color="#fff"/><stop offset="1" stop-color="#56ffe0"/>
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#ffaec8"/>
     </linearGradient>
     <clipPath id="frame"><rect width="1100" height="310" rx="22"/></clipPath>
     <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
@@ -16,7 +16,7 @@
 </defs>
   <g clip-path="url(#frame)">
     <rect width="1100" height="310" fill="url(#sky)"/>
-    <g id="stars" fill="#b8ddff" opacity=".32"><circle cx="32" cy="9" r="1.5"/><circle cx="225" cy="80" r="0.8"/><circle cx="418" cy="151" r="0.8"/><circle cx="611" cy="222" r="0.8"/><circle cx="804" cy="293" r="0.8"/><circle cx="997" cy="65" r="0.8"/><circle cx="100" cy="136" r="1.5"/><circle cx="293" cy="207" r="0.8"/><circle cx="486" cy="278" r="0.8"/><circle cx="679" cy="50" r="0.8"/><circle cx="872" cy="121" r="0.8"/><circle cx="1065" cy="192" r="0.8"/><circle cx="168" cy="263" r="1.5"/><circle cx="361" cy="35" r="0.8"/><circle cx="554" cy="106" r="0.8"/><circle cx="747" cy="177" r="0.8"/><circle cx="940" cy="248" r="0.8"/><circle cx="43" cy="20" r="0.8"/><circle cx="236" cy="91" r="1.5"/><circle cx="429" cy="162" r="0.8"/><circle cx="622" cy="233" r="0.8"/><circle cx="815" cy="5" r="0.8"/><circle cx="1008" cy="76" r="0.8"/><circle cx="111" cy="147" r="0.8"/><circle cx="304" cy="218" r="1.5"/><circle cx="497" cy="289" r="0.8"/><circle cx="690" cy="61" r="0.8"/><circle cx="883" cy="132" r="0.8"/><circle cx="1076" cy="203" r="0.8"/><circle cx="179" cy="274" r="0.8"/><circle cx="372" cy="46" r="1.5"/><circle cx="565" cy="117" r="0.8"/><circle cx="758" cy="188" r="0.8"/><circle cx="951" cy="259" r="0.8"/><circle cx="54" cy="31" r="0.8"/><circle cx="247" cy="102" r="0.8"/><circle cx="440" cy="173" r="1.5"/><circle cx="633" cy="244" r="0.8"/><circle cx="826" cy="16" r="0.8"/><circle cx="1019" cy="87" r="0.8"/><circle cx="122" cy="158" r="0.8"/><circle cx="315" cy="229" r="0.8"/><circle cx="508" cy="1" r="1.5"/><circle cx="701" cy="72" r="0.8"/><circle cx="894" cy="143" r="0.8"/><circle cx="1087" cy="214" r="0.8"/><circle cx="190" cy="285" r="0.8"/><circle cx="383" cy="57" r="0.8"/><circle cx="576" cy="128" r="1.5"/><circle cx="769" cy="199" r="0.8"/><circle cx="962" cy="270" r="0.8"/><circle cx="65" cy="42" r="0.8"/><circle cx="258" cy="113" r="0.8"/><circle cx="451" cy="184" r="0.8"/><circle cx="644" cy="255" r="1.5"/><circle cx="837" cy="27" r="0.8"/><circle cx="1030" cy="98" r="0.8"/><circle cx="133" cy="169" r="0.8"/><circle cx="326" cy="240" r="0.8"/><circle cx="519" cy="12" r="0.8"/><circle cx="712" cy="83" r="1.5"/><circle cx="905" cy="154" r="0.8"/><circle cx="8" cy="225" r="0.8"/><circle cx="201" cy="296" r="0.8"/><circle cx="394" cy="68" r="0.8"/><circle cx="587" cy="139" r="0.8"/></g>
+    <g id="stars" fill="#ffe5fb" opacity=".32"><circle cx="32" cy="9" r="1.5"/><circle cx="225" cy="80" r="0.8"/><circle cx="418" cy="151" r="0.8"/><circle cx="611" cy="222" r="0.8"/><circle cx="804" cy="293" r="0.8"/><circle cx="997" cy="65" r="0.8"/><circle cx="100" cy="136" r="1.5"/><circle cx="293" cy="207" r="0.8"/><circle cx="486" cy="278" r="0.8"/><circle cx="679" cy="50" r="0.8"/><circle cx="872" cy="121" r="0.8"/><circle cx="1065" cy="192" r="0.8"/><circle cx="168" cy="263" r="1.5"/><circle cx="361" cy="35" r="0.8"/><circle cx="554" cy="106" r="0.8"/><circle cx="747" cy="177" r="0.8"/><circle cx="940" cy="248" r="0.8"/><circle cx="43" cy="20" r="0.8"/><circle cx="236" cy="91" r="1.5"/><circle cx="429" cy="162" r="0.8"/><circle cx="622" cy="233" r="0.8"/><circle cx="815" cy="5" r="0.8"/><circle cx="1008" cy="76" r="0.8"/><circle cx="111" cy="147" r="0.8"/><circle cx="304" cy="218" r="1.5"/><circle cx="497" cy="289" r="0.8"/><circle cx="690" cy="61" r="0.8"/><circle cx="883" cy="132" r="0.8"/><circle cx="1076" cy="203" r="0.8"/><circle cx="179" cy="274" r="0.8"/><circle cx="372" cy="46" r="1.5"/><circle cx="565" cy="117" r="0.8"/><circle cx="758" cy="188" r="0.8"/><circle cx="951" cy="259" r="0.8"/><circle cx="54" cy="31" r="0.8"/><circle cx="247" cy="102" r="0.8"/><circle cx="440" cy="173" r="1.5"/><circle cx="633" cy="244" r="0.8"/><circle cx="826" cy="16" r="0.8"/><circle cx="1019" cy="87" r="0.8"/><circle cx="122" cy="158" r="0.8"/><circle cx="315" cy="229" r="0.8"/><circle cx="508" cy="1" r="1.5"/><circle cx="701" cy="72" r="0.8"/><circle cx="894" cy="143" r="0.8"/><circle cx="1087" cy="214" r="0.8"/><circle cx="190" cy="285" r="0.8"/><circle cx="383" cy="57" r="0.8"/><circle cx="576" cy="128" r="1.5"/><circle cx="769" cy="199" r="0.8"/><circle cx="962" cy="270" r="0.8"/><circle cx="65" cy="42" r="0.8"/><circle cx="258" cy="113" r="0.8"/><circle cx="451" cy="184" r="0.8"/><circle cx="644" cy="255" r="1.5"/><circle cx="837" cy="27" r="0.8"/><circle cx="1030" cy="98" r="0.8"/><circle cx="133" cy="169" r="0.8"/><circle cx="326" cy="240" r="0.8"/><circle cx="519" cy="12" r="0.8"/><circle cx="712" cy="83" r="1.5"/><circle cx="905" cy="154" r="0.8"/><circle cx="8" cy="225" r="0.8"/><circle cx="201" cy="296" r="0.8"/><circle cx="394" cy="68" r="0.8"/><circle cx="587" cy="139" r="0.8"/></g>
     <g id="waves" fill="none" stroke="url(#light)" stroke-width="1" opacity=".53">
     <path d="M-20 260 C210 166 326 356 561 238 S822 365 1130 45"/>
     <path d="M-20 263 C210 173 326 353 561 241 S822 357 1130 53"/>
@@ -48,21 +48,21 @@
     <path d="M-20 341 C210 355 326 275 561 319 S822 149 1130 261"/>
     </g>
     <g transform="translate(863 150)" fill="none">
-      <circle r="101" fill="#090f25" stroke="url(#light)" stroke-width="2"/>
+      <circle r="101" fill="#211536" stroke="url(#light)" stroke-width="2"/>
       <g id="halo" filter="url(#glow)" opacity=".5" stroke="url(#light)" stroke-width="8">
         <circle r="100"/><ellipse rx="196" ry="54" transform="rotate(-24)"/>
       </g>
       <ellipse rx="196" ry="54" transform="rotate(-24)" stroke="url(#light)" stroke-width="1.5"/>
-      <circle r="98" fill="#090f25"/>
+      <circle r="98" fill="#211536"/>
       <g id="dial">
-        <circle r="114" stroke="#9fcaff" stroke-width="6" stroke-dasharray="1 5" opacity=".65"/>
+        <circle r="114" stroke="#e4ceff" stroke-width="6" stroke-dasharray="1 5" opacity=".65"/>
         <circle r="126" stroke="url(#light)" stroke-width="3" stroke-dasharray="92 14 4 286"/>
-        <circle r="88" stroke="#5fd8ff" stroke-dasharray="20 8 3 8" opacity=".45"/>
+        <circle r="88" stroke="#ffabd6" stroke-dasharray="20 8 3 8" opacity=".45"/>
       </g>
       <g id="orbit">
-        <circle r="137" stroke="#99eaff" stroke-opacity=".22"/>
-        <circle cx="-137" r="5" fill="#6affea"/><circle cx="-137" r="10" stroke="#6affea"/>
-        <circle cx="137" r="4" fill="#ffa6fe"/>
+        <circle r="137" stroke="#ffd7e6" stroke-opacity=".22"/>
+        <circle cx="-137" r="5" fill="#ffca99"/><circle cx="-137" r="10" stroke="#ffca99"/>
+        <circle cx="137" r="4" fill="#ffc3ea"/>
       </g>
       <g transform="skewX(-13)" fill="url(#ice)">
         <path d="M-65-34H-18L-6-22V-3L-21 10-4 34H-25L-50 0H-29L-23-6V-14L-28-19H-65ZM-65-10H-49V34H-65Z"/>
@@ -70,10 +70,10 @@
       </g>
     </g>
     <g font-family="Arial, Helvetica, sans-serif">
-      <path d="M55 66h36" stroke="#5affe0" stroke-width="3"/>
-      <text x="105" y="73" font-family="Consolas, monospace" font-size="20" letter-spacing="3" fill="#74ffe6">@ROKYH459</text>
-      <text x="49" y="162" fill="#f4faff" font-size="89" font-weight="700" letter-spacing="-4">Roky Hossain<tspan fill="#54ffe0">.</tspan></text>
-      <text x="55" y="211" font-size="28" fill="#d2e5ff">Full-Stack Developer <tspan fill="#59ffe0"> / </tspan> Software Engineer</text>
+      <path d="M55 66h36" stroke="#ffadba" stroke-width="3"/>
+      <text x="105" y="73" font-family="Consolas, monospace" font-size="20" letter-spacing="3" fill="#ffbfac">@ROKYH459</text>
+      <text x="49" y="162" fill="#fff8fc" font-size="89" font-weight="700" letter-spacing="-4">Roky Hossain<tspan fill="#ffa1c7">.</tspan></text>
+      <text x="55" y="211" font-size="28" fill="#ecdefc">Full-Stack Developer <tspan fill="#ffb8ae"> / </tspan> Software Engineer</text>
     </g>
   </g>
 </svg>

@@ -1,97 +1,46 @@
-
-<h1 align="center">Hi, I'm Roky Hossain 👋</h1>
-
-<h3 align="center">Full-Stack Developer | Software Engineer</h3>
+<img src="./assets/banner.svg" width="100%" alt="Roky Hossain — Full-Stack Developer and Software Engineer">
 
 <p align="center">
-  Building scalable web applications and business solutions.
+  <a href="https://rokyh459.github.io/portfolio/"><img src="./assets/portfolio.svg" width="138" alt="View my portfolio"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/roky-hossain47"><img src="./assets/linkedin.svg" width="138" alt="Connect with me on LinkedIn"></a>
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,django,js,tailwind,nextjs,mysql,git,docker" />
-</p>
+I'm a full-stack developer based in **Dhaka, Bangladesh**. I build web applications that help teams teach courses, sell products, and support customers.
+
+I work primarily with **PHP and Laravel**, from designing databases and REST APIs to building interfaces and integrating third-party services.
+
+## Selected work
+
+| Product | What I built |
+| :--- | :--- |
+| **HelpDX** | A support desk where teams track tickets and reuse answers to common questions. |
+| **[Academy ↗](https://demo.creativeitem.com/academy)** | A Laravel learning platform where instructors publish courses and students follow lessons. |
+| **[Flixoo ↗](https://demo.flixoo.app/)** | A content management system for movies, series, and live TV. |
+
+## Tech stack
 
 <p align="center">
-  <a href="https://rokyh459.github.io/portfolio/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/🌐_EXPLORE_MY_PORTFOLIO-0D9488?style=for-the-badge&labelColor=0d1117" alt="Explore My Portfolio" />
-  </a>
-  <a href="YOUR_LINKEDIN_PROFILE_URL" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/IN-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,django,mysql,js,react,nextjs,tailwind,html,css,git,github,docker,linux,vscode&amp;perline=6" width="320" alt="PHP, Laravel, Node.js, Python, Django, MySQL, JavaScript, React, Next.js, Tailwind CSS, HTML, CSS, Git, GitHub, Docker, Linux and VS Code">
 </p>
 
 <details>
-<summary align="center"><b>Click to Explore Full Profile</b></summary>
+<summary><strong>More systems I build</strong></summary>
 
-<br>
+- **SaaS platforms** with separate workspaces for each customer and subscription billing
+- **Online stores and live shopping** with product catalogs, orders, and payments
+- **Point-of-sale systems** for tracking sales, inventory, and invoices
+- **CRM tools** for managing leads, customer relationships, and sales
 
-## 👨‍💻 About Me
+</details>
 
-I'm a Full-Stack Developer focused on designing and developing scalable web applications and business management solutions.
-
-I work across backend development, frontend implementation, database architecture, REST API development, and third-party integrations.
-
-### What I Build
-
-| Project | Description |
-|---|---|
-| SaaS Applications | Multi-tenant and subscription-based platforms |
-| LMS | Course, student, and learning management |
-| POS Systems | Sales, inventory, billing, and business operations |
-| eCommerce | Online stores, products, orders, and payments |
-| Live Commerce | Live selling and interactive shopping |
-| CRM | Customer, lead, and sales management |
-| Support Management | Ticketing and customer support systems |
-
----
-
-## 🛠️ Tech Stack
-
-**Backend**
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,django" />
-</p>
-
-**Frontend**
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,nextjs,react" />
-</p>
-
-**Database & Tools**
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,docker,linux,vscode" />
-</p>
-
----
-
-## 📊 GitHub Statistics
+<details>
+<summary><strong>GitHub activity</strong></summary>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=rokyh459&amp;theme=tokyonight&amp;hide_border=true" alt="Roky Hossain's GitHub contribution streak">
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🤝 Connect With Me
-
-<p>
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>Turning ideas into practical software solutions.</i>
-</p>
+[Browse my repositories ↗](https://github.com/rokyh459?tab=repositories)
 
 </details>

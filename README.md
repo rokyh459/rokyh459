@@ -21,17 +21,22 @@
 
 ## About me
 
-I'm a full-stack developer based in **Dhaka, Bangladesh**. I build web applications that help teams teach courses, sell products, and support customers.
+I'm **Roky Hossain**, a full-stack developer based in Dhaka, Bangladesh. I build and maintain **PHP and Laravel** applications, from online learning platforms to subscription-based software.
 
-I work primarily with **PHP and Laravel**, from designing databases and REST APIs to building interfaces and integrating third-party services.
+I started in software support, where I saw how small design decisions affect people’s daily work. That experience shaped how I built **HelpDX**, my own help desk product. When customers ask the same question, support agents can reuse a proven answer right where they manage tickets.
+
+When we work together, I start by walking through a real task with you. What does your team need to accomplish, and where do they get stuck? From there, we agree on **what to ship first** and what can wait. I can handle the database, APIs, integrations, and user interface, then stay involved after launch to fix issues and improve performance.
 
 ## Selected work
 
-| Product | What I built |
+| Product | My role and contribution |
 | :--- | :--- |
-| **HelpDX** | A support desk where teams track tickets and reuse answers to common questions. |
-| **[Academy ↗](https://demo.creativeitem.com/academy)** | A Laravel learning platform where instructors publish courses and students follow lessons. |
-| **[Flixoo ↗](https://demo.flixoo.app/)** | A content management system for movies, series, and live TV. |
+| **[HelpDX ↗](https://demo.rokbyte.com/helpdx)** | Created my own help desk to help support teams track tickets and share reusable replies. |
+| **[Academy ↗](https://demo.creativeitem.com/academy)** | Built and maintained a learning platform where instructors publish courses and students follow lessons. |
+| **[Flixoo ↗](https://demo.flixoo.app/)** | Built and maintained a Laravel CMS for managing and monetizing movies, series, and live TV. |
+| **[Insight CRM ↗](https://demo.creativeitem.com/crm)** | Contributed to a SaaS platform that brings customer records and project coordination into one workspace. |
+| **[Atlas ↗](https://demo.creativeitem.com/atlas-laravel)** | Helped develop a searchable business directory where customers can find local services. |
+| **[Neoflex ↗](https://demo.creativeitem.com/neoflex3)** | Contributed to a Laravel application that businesses use to launch movie streaming services. |
 
 ## More systems I build
 
@@ -45,7 +50,5 @@ I work primarily with **PHP and Laravel**, from designing databases and REST API
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=rokyh459&amp;theme=tokyonight&amp;hide_border=true" alt="Roky Hossain's GitHub contribution streak">
 </p>
-
-[Browse my repositories ↗](https://github.com/rokyh459?tab=repositories)
 
 </details>

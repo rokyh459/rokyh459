@@ -21,11 +21,13 @@
 
 ## About me
 
-I'm **Roky Hossain**, a full-stack developer based in Dhaka, Bangladesh. I build and maintain **PHP and Laravel** applications, from online learning platforms to subscription-based software.
+I'm **Roky Hossain**, a **full-stack developer** based in Dhaka, Bangladesh. I design, build, and maintain websites and web applications, from business websites and online stores to learning platforms, streaming services, and custom SaaS products.
 
-I started in software support, where I saw how small design decisions affect people’s daily work. That experience shaped how I built **HelpDX**, my own help desk product. When customers ask the same question, support agents can reuse a proven answer right where they manage tickets.
+I choose the technology that fits your goals, your existing systems, and what your team can maintain. I work with **React and Next.js** on the frontend and **Node.js, Python/Django, and PHP/Laravel** on the backend. I also design databases, build APIs, and integrate third-party services.
 
-When we work together, I start by walking through a real task with you. What does your team need to accomplish, and where do they get stuck? From there, we agree on **what to ship first** and what can wait. I can handle the database, APIs, integrations, and user interface, then stay involved after launch to fix issues and improve performance.
+My background in software support taught me to look for the small frustrations that slow people down. In **HelpDX**, the help desk I built, agents can reuse answers to common questions without leaving the ticket they're working on.
+
+When we work together, we start by mapping out what your users need and agreeing on **what to launch first**. I can take your project from that first conversation through development and launch, then stay involved to fix issues, improve performance, and add features as your business grows.
 
 ## Selected work
 

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="148" height="42" viewBox="0 0 148 42">
   <title>Connect on LinkedIn</title>
-  <rect x=".75" y=".75" width="146.5" height="40.5" rx="10" fill="#0b1830" stroke="#69caff" stroke-width="1.5"/>
-  <path d="M119 26l10-10m-9 0h9v9" stroke="#69caff" stroke-width="1.5" fill="none"/>
-  <rect x="14" y="12" width="18" height="18" rx="3" fill="#69caff"/>
+  <rect x=".75" y=".75" width="146.5" height="40.5" rx="10" fill="#0d182e" stroke="#278afc" stroke-width="1.5"/>
+  <path d="M119 26l10-10m-9 0h9v9" stroke="#15c1e4" stroke-width="1.5" fill="none"/>
+  <rect x="14" y="12" width="18" height="18" rx="3" fill="#278afc"/>
   <g font-family="Arial, sans-serif" font-weight="bold">
-    <text x="16.5" y="27" font-size="15" fill="#081830">in</text>
-    <text x="42" y="27" font-size="17" fill="#f4f9ff">LinkedIn</text>
+    <text x="16.5" y="27" font-size="15" fill="#f7f7fa">in</text>
+    <text x="42" y="27" font-size="17" fill="#f7f7fa">LinkedIn</text>
   </g>
 </svg>

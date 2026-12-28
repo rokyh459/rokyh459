@@ -11,11 +11,11 @@
 </p>
 
 <p align="center">
-  <a href="https://rokbyte.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/rokbyte.svg" width="138" alt="Visit RokByte"></a>
+  <a href="https://rokbyte.com/"><img src="./assets/rokbyte.svg" width="138" alt="Visit RokByte"></a>
   &nbsp;
-  <a href="https://rokyh459.github.io/portfolio/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio.svg" width="138" alt="View my portfolio"></a>
+  <a href="https://rokyh459.github.io/portfolio/"><img src="./assets/portfolio.svg" width="138" alt="View my portfolio"></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/roky-hossain47" target="_blank" rel="noopener noreferrer"><img src="./assets/linkedin.svg" width="138" alt="Connect with me on LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/roky-hossain47"><img src="./assets/linkedin.svg" width="138" alt="Connect with me on LinkedIn"></a>
 </p>
 
 <details>
@@ -35,12 +35,12 @@ I like to put a working version in your hands early, then refine the product bas
 
 | Product | My role and contribution |
 | :--- | :--- |
-| **<a href="https://demo.flixoo.app/" target="_blank" rel="noopener noreferrer">Flixoo ↗</a>** | Built and maintained an OTT content management system for publishing and monetizing movies, series, and live channels. |
-| **<a href="https://demo.creativeitem.com/academy" target="_blank" rel="noopener noreferrer">Academy ↗</a>** | Built and maintained a learning platform with course management, quizzes, student dashboards, and certificates. |
-| **<a href="https://demo.creativeitem.com/atlas-laravel" target="_blank" rel="noopener noreferrer">Atlas ↗</a>** | Contributed to a searchable business directory with advanced search and service booking. |
-| **<a href="https://demo.rokbyte.com/helpdx" target="_blank" rel="noopener noreferrer">HelpDX ↗</a>** | Created a dedicated help desk for ticket, user, knowledge base, and customer support management. |
-| **<a href="https://demo.creativeitem.com/crm" target="_blank" rel="noopener noreferrer">Insight CRM ↗</a>** | Contributed to a SaaS workspace for customer records and project coordination. |
-| **<a href="https://demo.creativeitem.com/neoflex3" target="_blank" rel="noopener noreferrer">Neoflex ↗</a>** | Contributed to a Laravel application for launching movie streaming services. |
+| **[Flixoo ↗](https://demo.flixoo.app/)** | Built and maintained an OTT content management system for publishing and monetizing movies, series, and live channels. |
+| **[Academy ↗](https://demo.creativeitem.com/academy)** | Built and maintained a learning platform with course management, quizzes, student dashboards, and certificates. |
+| **[Atlas ↗](https://demo.creativeitem.com/atlas-laravel)** | Contributed to a searchable business directory with advanced search and service booking. |
+| **[HelpDX ↗](https://demo.rokbyte.com/helpdx)** | Created a dedicated help desk for ticket, user, knowledge base, and customer support management. |
+| **[Insight CRM ↗](https://demo.creativeitem.com/crm)** | Contributed to a SaaS workspace for customer records and project coordination. |
+| **[Neoflex ↗](https://demo.creativeitem.com/neoflex3)** | Contributed to a Laravel application for launching movie streaming services. |
 
 ## More systems I build
 
@@ -55,17 +55,17 @@ I like to put a working version in your hands early, then refine the product bas
 Tell me what you're building, who it's for, and where you need help.
 
 - **Location:** Dhaka, Bangladesh
-- **Email:** <a href="mailto:mdrokeyhossian@gmail.com">mdrokeyhossian@gmail.com</a>
-- **Website:** <a href="https://rokbyte.com/" target="_blank" rel="noopener noreferrer">rokbyte.com</a>
-- **Portfolio:** <a href="https://rokyh459.github.io/portfolio/" target="_blank" rel="noopener noreferrer">rokyh459.github.io/portfolio</a>
-- **GitHub:** <a href="https://github.com/rokyh459" target="_blank" rel="noopener noreferrer">github.com/rokyh459</a>
-- **LinkedIn:** <a href="https://www.linkedin.com/in/roky-hossain47" target="_blank" rel="noopener noreferrer">linkedin.com/in/roky-hossain47</a>
-- **Telegram:** <a href="https://t.me/mdrokeyhossian" target="_blank" rel="noopener noreferrer">t.me/mdrokeyhossian</a>
-- **WhatsApp:** <a href="https://wa.me/8801776785556" target="_blank" rel="noopener noreferrer">wa.me/8801776785556</a>
+- **Email:** [mdrokeyhossian@gmail.com](mailto:mdrokeyhossian@gmail.com)
+- **Website:** [rokbyte.com](https://rokbyte.com/)
+- **Portfolio:** [rokyh459.github.io/portfolio](https://rokyh459.github.io/portfolio/)
+- **GitHub:** [github.com/rokyh459](https://github.com/rokyh459)
+- **LinkedIn:** [linkedin.com/in/roky-hossain47](https://www.linkedin.com/in/roky-hossain47)
+- **Telegram:** [t.me/mdrokeyhossian](https://t.me/mdrokeyhossian)
+- **WhatsApp:** [wa.me/8801776785556](https://wa.me/8801776785556)
 
 ## GitHub activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=rokyh459&amp;theme=tokyonight&amp;hide_border=true" alt="Roky Hossain's GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com/?user=rokyh459&amp;hide_border=true&amp;background=0D182E&amp;ring=278AFC&amp;fire=15C1E4&amp;currStreakLabel=ABC0FF&amp;sideLabels=C3D1E5&amp;currStreakNum=F7F7FA&amp;sideNums=F7F7FA&amp;dates=A6ACBC" alt="Roky Hossain's GitHub contribution streak">
 </p>
 </details>

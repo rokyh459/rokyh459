@@ -11,6 +11,8 @@
 </p>
 
 <p align="center">
+  <a href="https://rokbyte.com/"><img src="./assets/rokbyte.svg" width="138" alt="Visit RokByte"></a>
+  &nbsp;
   <a href="https://rokyh459.github.io/portfolio/"><img src="./assets/portfolio.svg" width="138" alt="View my portfolio"></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/roky-hossain47"><img src="./assets/linkedin.svg" width="138" alt="Connect with me on LinkedIn"></a>
@@ -21,31 +23,45 @@
 
 ## About me
 
-I'm **Roky Hossain**, a **full-stack developer** based in Dhaka, Bangladesh. I design, build, and maintain websites and web applications, from business websites and online stores to learning platforms, streaming services, and custom SaaS products.
+I'm **Roky Hossain**, the developer behind **RokByte** and a full-stack developer based in Dhaka, Bangladesh. I build Laravel web applications for online learning, video streaming, customer support, business software, and custom SaaS products.
 
-I choose the technology that fits your goals, your existing systems, and what your team can maintain. I work with **React and Next.js** on the frontend and **Node.js, Python/Django, and PHP/Laravel** on the backend. I also design databases, build APIs, and integrate third-party services.
+I work with clients anywhere in the world and choose the technology that fits the project, existing systems, and what the team can maintain. My toolkit includes **Laravel, PHP, Rust, Node.js, Next.js, React, TypeScript, Vue, Python/Django, MySQL, REST APIs, and Linux servers**.
 
-My background in software support taught me to look for the small frustrations that slow people down. In **HelpDX**, the help desk I built, agents can reuse answers to common questions without leaving the ticket they're working on.
+I started in technical support. That background still shapes how I build: I ask where someone gets stuck, then make the next step simpler. In **HelpDX**, for example, support agents can organize tickets and reuse answers to common questions.
 
-When we work together, we start by mapping out what your users need and agreeing on **what to launch first**. I can take your project from that first conversation through development and launch, then stay involved to fix issues, improve performance, and add features as your business grows.
+I like to put a working version in your hands early, then refine the product based on real feedback before launch.
 
 ## Selected work
 
 | Product | My role and contribution |
 | :--- | :--- |
-| **[HelpDX ↗](https://demo.rokbyte.com/helpdx)** | Created my own help desk to help support teams track tickets and share reusable replies. |
-| **[Academy ↗](https://demo.creativeitem.com/academy)** | Built and maintained a learning platform where instructors publish courses and students follow lessons. |
-| **[Flixoo ↗](https://demo.flixoo.app/)** | Built and maintained a Laravel CMS for managing and monetizing movies, series, and live TV. |
-| **[Insight CRM ↗](https://demo.creativeitem.com/crm)** | Contributed to a SaaS platform that brings customer records and project coordination into one workspace. |
-| **[Atlas ↗](https://demo.creativeitem.com/atlas-laravel)** | Helped develop a searchable business directory where customers can find local services. |
-| **[Neoflex ↗](https://demo.creativeitem.com/neoflex3)** | Contributed to a Laravel application that businesses use to launch movie streaming services. |
+| **[Flixoo ↗](https://demo.flixoo.app/)** | Built and maintained an OTT content management system for publishing and monetizing movies, series, and live channels. |
+| **[Academy ↗](https://demo.creativeitem.com/academy)** | Built and maintained a learning platform with course management, quizzes, student dashboards, and certificates. |
+| **[Atlas ↗](https://demo.creativeitem.com/atlas-laravel)** | Contributed to a searchable business directory with advanced search and service booking. |
+| **[HelpDX ↗](https://demo.rokbyte.com/helpdx)** | Created a dedicated help desk for ticket, user, knowledge base, and customer support management. |
+| **[Insight CRM ↗](https://demo.creativeitem.com/crm)** | Contributed to a SaaS workspace for customer records and project coordination. |
+| **[Neoflex ↗](https://demo.creativeitem.com/neoflex3)** | Contributed to a Laravel application for launching movie streaming services. |
 
 ## More systems I build
 
 - **SaaS platforms** with separate workspaces for each customer and subscription billing
-- **Online stores and live shopping** with product catalogs, orders, and payments
-- **Point-of-sale systems** for tracking sales, inventory, and invoices
-- **CRM tools** for managing leads, customer relationships, and sales
+- **Learning platforms** with courses, quizzes, progress tracking, and certificates
+- **Streaming products** with catalogs, live channels, subscriptions, localization, and payments
+- **Support systems** with ticket queues, reusable replies, knowledge bases, and team workflows
+- **Business tools** including CRM, POS, inventory, invoicing, and custom internal dashboards
+
+## Let's build together
+
+Tell me what you're building, who it's for, and where you need help.
+
+- **Location:** Dhaka, Bangladesh
+- **Email:** [mdrokeyhossian@gmail.com](mailto:mdrokeyhossian@gmail.com)
+- **Website:** [rokbyte.com](https://rokbyte.com/)
+- **Portfolio:** [rokyh459.github.io/portfolio](https://rokyh459.github.io/portfolio/)
+- **GitHub:** [github.com/rokyh459](https://github.com/rokyh459)
+- **LinkedIn:** [linkedin.com/in/roky-hossain47](https://www.linkedin.com/in/roky-hossain47)
+- **Telegram:** [t.me/mdrokeyhossian](https://t.me/mdrokeyhossian)
+- **WhatsApp:** [wa.me/8801776785556](https://wa.me/8801776785556)
 
 ## GitHub activity
 

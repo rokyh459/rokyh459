@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://rokyh459.github.io/portfolio/"><img src="./assets/portfolio.svg" width="138" alt="View my portfolio"></a>
+  <a href="https://rokbyte.com/"><img src="./assets/portfolio.svg" width="138" alt="View my portfolio"></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/roky-hossain47"><img src="./assets/linkedin.svg" width="138" alt="Connect with me on LinkedIn"></a>
 </p>
